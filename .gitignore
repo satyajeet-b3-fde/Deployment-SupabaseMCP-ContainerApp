@@ -1,0 +1,19 @@
+# Secrets
+.env
+!.env.example
+
+# SQL is documented in README.md
+schema.sql
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Editors, tools and Office lock files
+.vscode/
+.sf/
+~$*
+
+# Local scripts and raw screenshots used to build the files in doc/
+foundry-guide/
